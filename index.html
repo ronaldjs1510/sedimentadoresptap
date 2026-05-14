@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sedimentación – Agua para Consumo Humano</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero-bg">
+      <div class="wave wave1"></div>
+      <div class="wave wave2"></div>
+      <div class="wave wave3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge">Ingeniería Sanitaria · UNSA 2025</div>
+      <h1 class="hero-title">
+        <span class="title-line">Sedimentación</span>
+        <span class="title-sub">Agua para Consumo Humano</span>
+      </h1>
+      <p class="hero-desc">
+        Proceso físico fundamental para la potabilización del agua. Diseño, parámetros, normativa peruana e internacional.
+      </p>
+      <div class="team-chips">
+        <span class="chip chip-1">R. Jinchuña S.</span>
+        <span class="chip chip-2">D. J. Rojas Y.</span>
+        <span class="chip chip-3">R.R. Gonzales Ch.</span>
+        <span class="chip chip-4">L. A. Zaga Q.</span>
+        <span class="chip chip-5">S. L. Quispe Z.</span>
+      </div>
+    </div>
+    <nav class="top-nav">
+      <a href="#parte1">I</a>
+      <a href="#parte2">II</a>
+      <a href="#parte3">III</a>
+      <a href="#parte4">IV</a>
+      <a href="#parte5">V</a>
+    </nav>
+  </header>
+
+  <!-- ===== ÍNDICE ===== -->
+  <section class="indice">
+    <h2 class="section-label">Contenido</h2>
+    <div class="indice-grid">
+      <a class="indice-card c1" href="#parte1">
+        <span class="indice-num">01</span>
+        <span class="indice-title">Fundamentos de Sedimentación</span>
+        <span class="indice-autor">Jinchuña Salamanca, R.</span>
+      </a>
+      <a class="indice-card c2" href="#parte2">
+        <span class="indice-num">02</span>
+        <span class="indice-title">Tipos: Circular y Rectangular</span>
+        <span class="indice-autor">Rojas Yana, D. J.</span>
+      </a>
+      <a class="indice-card c3" href="#parte3">
+        <span class="indice-num">03</span>
+        <span class="indice-title">Parámetros de Diseño</span>
+        <span class="indice-autor">Gonzales Chirinos, R.R.</span>
+      </a>
+      <a class="indice-card c4" href="#parte4">
+        <span class="indice-num">04</span>
+        <span class="indice-title">Diseño Hidráulico</span>
+        <span class="indice-autor">Zaga Quispe, L. A.</span>
+      </a>
+      <a class="indice-card c5" href="#parte5">
+        <span class="indice-num">05</span>
+        <span class="indice-title">Normativa Peruana e Internacional</span>
+        <span class="indice-autor">Quispe Zarate, S. L.</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== PARTE 1 ===== -->
+  <section class="parte" id="parte1">
+    <div class="parte-header p1-bg">
+      <div class="parte-meta">
+        <span class="parte-num">Parte I</span>
+        <span class="parte-autor">Jinchuña Salamanca, R. · Nivel: Introductorio</span>
+      </div>
+      <h2 class="parte-titulo">Fundamentos de Sedimentación</h2>
+    </div>
+    <div class="parte-body">
+      <div class="intro-block">
+        <p>
+          La <strong>sedimentación</strong> es el proceso físico mediante el cual las partículas en suspensión presentes en el agua se separan por acción de la gravedad, depositándose en el fondo del tanque. Es una etapa esencial dentro de la cadena de potabilización del agua para consumo humano.
+        </p>
+      </div>
+
+      <h3>1.1 Definición y Propósito</h3>
+      <p>En una planta de tratamiento de agua potable, la sedimentación se aplica generalmente <em>después de la coagulación y floculación</em>, cuando las partículas coloidales ya se han aglomerado en flóculos lo suficientemente grandes para asentarse. Su propósito es:</p>
+      <ul>
+        <li>Reducir la turbiedad del agua cruda.</li>
+        <li>Disminuir la carga de sólidos a etapas posteriores (filtración).</li>
+        <li>Remover microorganismos patógenos asociados a partículas sólidas.</li>
+        <li>Reducir el consumo de cloro en la desinfección final.</li>
+      </ul>
+
+      <h3>1.2 Principio de Stokes</h3>
+      <p>La velocidad de sedimentación de una partícula esférica en un fluido en reposo está dada por la <strong>Ley de Stokes</strong>:</p>
+      <div class="formula-box">
+        <div class="formula">
+          <span>v<sub>s</sub></span>
+          <span class="eq">=</span>
+          <span class="frac">
+            <span class="num">g · (ρ<sub>p</sub> − ρ<sub>f</sub>) · d²</span>
+            <span class="den">18 · μ</span>
+          </span>
+        </div>
+        <div class="formula-legend">
+          <div><code>v<sub>s</sub></code> = velocidad de sedimentación (m/s)</div>
+          <div><code>g</code> = aceleración gravitacional (9.81 m/s²)</div>
+          <div><code>ρ<sub>p</sub></code> = densidad de la partícula (kg/m³)</div>
+          <div><code>ρ<sub>f</sub></code> = densidad del fluido (kg/m³)</div>
+          <div><code>d</code> = diámetro de la partícula (m)</div>
+          <div><code>μ</code> = viscosidad dinámica del fluido (Pa·s)</div>
+        </div>
+      </div>
+      <p>La ley de Stokes es válida para <em>flujo laminar</em> (Re &lt; 1). Para partículas más grandes se emplean las correlaciones de Allen o Newton.</p>
+
+      <h3>1.3 Tipos de Sedimentación según la Concentración</h3>
+      <div class="tabla-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Tipo</th>
+              <th>Característica</th>
+              <th>Aplicación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tipo I</strong> (discreta)</td>
+              <td>Partículas independientes, sin interacción</td>
+              <td>Arenas, grava fina</td>
+            </tr>
+            <tr>
+              <td><strong>Tipo II</strong> (floculenta)</td>
+              <td>Partículas coagulan mientras caen; velocidad aumenta</td>
+              <td>Flóculos de coagulación</td>
+            </tr>
+            <tr>
+              <td><strong>Tipo III</strong> (en masa)</td>
+              <td>Alta concentración; interfaz lodo-agua definida</td>
+              <td>Espesadores de lodos</td>
+            </tr>
+            <tr>
+              <td><strong>Tipo IV</strong> (compresión)</td>
+              <td>Lodo compacto bajo peso propio</td>
+              <td>Fondo de espesadores</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>1.4 Etapas en la Planta de Tratamiento</h3>
+      <div class="flujo-process">
+        <div class="fp-step">Captación</div>
+        <div class="fp-arrow">→</div>
+        <div class="fp-step">Coagulación</div>
+        <div class="fp-arrow">→</div>
+        <div class="fp-step">Floculación</div>
+        <div class="fp-arrow">→</div>
+        <div class="fp-step active">Sedimentación</div>
+        <div class="fp-arrow">→</div>
+        <div class="fp-step">Filtración</div>
+        <div class="fp-arrow">→</div>
+        <div class="fp-step">Desinfección</div>
+        <div class="fp-arrow">→</div>
+        <div class="fp-step">Distribución</div>
+      </div>
+
+      <h3>1.5 Factores que Afectan la Sedimentación</h3>
+      <ul>
+        <li><strong>Temperatura:</strong> A mayor temperatura, menor viscosidad → mayor velocidad de sedimentación.</li>
+        <li><strong>Tamaño y forma de la partícula:</strong> Mayor diámetro equivalente = mayor velocidad.</li>
+        <li><strong>Densidad relativa:</strong> Mayor diferencia de densidades = mayor fuerza gravitacional neta.</li>
+        <li><strong>Turbulencia hidráulica:</strong> Flujos turbulentos resuspenden partículas; se busca flujo laminar en los sedimentadores.</li>
+        <li><strong>Cortocircuitos hidráulicos:</strong> Reducen el tiempo real de retención y la eficiencia.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== PARTE 2 ===== -->
+  <section class="parte" id="parte2">
+    <div class="parte-header p2-bg">
+      <div class="parte-meta">
+        <span class="parte-num">Parte II</span>
+        <span class="parte-autor">Rojas Yana, D. J. · Nivel: Básico-Intermedio</span>
+      </div>
+      <h2 class="parte-titulo">Tipos de Sedimentadores: Circular y Rectangular</h2>
+    </div>
+    <div class="parte-body">
+      <div class="intro-block">
+        <p>
+          Los sedimentadores se clasifican principalmente por su <strong>geometría en planta</strong>: rectangular y circular (también llamado radial). Cada uno presenta ventajas según el caudal tratado, el espacio disponible y la facilidad de operación.
+        </p>
+      </div>
+
+      <div class="comparacion-grid">
+        <div class="comp-card tipo-rect">
+          <div class="comp-header">
+            <div class="tipo-icon">▬</div>
+            <h3>Sedimentador Rectangular</h3>
+          </div>
+          <div class="comp-body">
+            <p>El agua ingresa por un extremo y sale por el opuesto. El flujo es horizontal y uniforme a lo largo del tanque.</p>
+            <div class="diagram-rect">
+              <div class="dr-agua-entra">→ Agua cruda</div>
+              <div class="dr-tank">
+                <div class="dr-floc">↓ ↓ ↓ ↓ ↓ ↓</div>
+                <div class="dr-lodo">Zona de lodos</div>
+              </div>
+              <div class="dr-agua-sale">Agua clarificada →</div>
+            </div>
+            <h4>Ventajas</h4>
+            <ul>
+              <li>Flujo más uniforme y predecible.</li>
+              <li>Fácil acceso para mantenimiento de raspadores de fondo.</li>
+              <li>Menor efecto de viento (en tanques descubiertos).</li>
+              <li>Menor costo por unidad de área en plantas de mediana y gran escala.</li>
+              <li>Se pueden construir en serie o en paralelo fácilmente.</li>
+            </ul>
+            <h4>Desventajas</h4>
+            <ul>
+              <li>Mayor área requerida en comparación al circular para igual caudal.</li>
+              <li>Posibles cortocircuitos en las esquinas.</li>
+            </ul>
+            <h4>Dimensiones típicas</h4>
+            <div class="dim-table">
+              <div class="dt-row"><span>Relación L/B</span><span>3:1 a 6:1</span></div>
+              <div class="dt-row"><span>Profundidad (H)</span><span>2.5 – 5.0 m</span></div>
+              <div class="dt-row"><span>Velocidad horizontal</span><span>0.9 – 1.8 m/min</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="comp-card tipo-circ">
+          <div class="comp-header">
+            <div class="tipo-icon">◯</div>
+            <h3>Sedimentador Circular</h3>
+          </div>
+          <div class="comp-body">
+            <p>El agua ingresa por el centro y fluye radialmente hacia la periferia, donde se recolecta mediante canaletas. Los sólidos se deslizan al fondo cónico.</p>
+            <div class="diagram-circ">
+              <div class="dc-outer">
+                <div class="dc-inner">↓ Entrada central</div>
+                <div class="dc-arrows">← ← ←<br/>→ → →</div>
+                <div class="dc-bottom">▼ Lodos</div>
+              </div>
+              <div class="dc-canal">Canaleta perimetral</div>
+            </div>
+            <h4>Ventajas</h4>
+            <ul>
+              <li>Menor área de terreno por volumen equivalente.</li>
+              <li>Mecanismo de remoción de lodos más simple (puente giratorio).</li>
+              <li>Adecuado para caudales altos y continuos.</li>
+              <li>Diseño estructural eficiente (losa circular).</li>
+            </ul>
+            <h4>Desventajas</h4>
+            <ul>
+              <li>Distribución de flujo no uniforme → mayor cortocircuito.</li>
+              <li>Mayor costo del mecanismo rotatorio de limpieza.</li>
+              <li>Menos eficiente en zonas con vientos fuertes.</li>
+            </ul>
+            <h4>Dimensiones típicas</h4>
+            <div class="dim-table">
+              <div class="dt-row"><span>Diámetro</span><span>10 – 60 m</span></div>
+              <div class="dt-row"><span>Profundidad</span><span>3.0 – 5.0 m</span></div>
+              <div class="dt-row"><span>Pendiente del fondo</span><span>1:12 (8%)</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>2.3 Sedimentadores de Alta Tasa (Laminares)</h3>
+      <p>
+        Una variante moderna son los <strong>sedimentadores de alta tasa</strong> (tubos o placas inclinadas), que aumentan el área de sedimentación dentro del mismo volumen:
+      </p>
+      <div class="tabla-wrapper">
+        <table>
+          <thead>
+            <tr><th>Parámetro</th><th>Sedimentador Convencional</th><th>Alta Tasa (Tubos/Placas)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Carga superficial</td><td>20 – 60 m³/m²·d</td><td>80 – 200 m³/m²·d</td></tr>
+            <tr><td>Tiempo de retención</td><td>2 – 4 h</td><td>0.5 – 1 h</td></tr>
+            <tr><td>Área requerida</td><td>Alta</td><td>30 – 50% menor</td></tr>
+            <tr><td>Complejidad</td><td>Baja</td><td>Media</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2.4 Selección del Tipo según Condiciones</h3>
+      <div class="seleccion-grid">
+        <div class="sel-item">
+          <div class="sel-cond">Caudal &lt; 50 L/s</div>
+          <div class="sel-rec">Rectangular pequeño o sedimentador de alta tasa</div>
+        </div>
+        <div class="sel-item">
+          <div class="sel-cond">Caudal 50–500 L/s</div>
+          <div class="sel-rec">Rectangular o circular convencional</div>
+        </div>
+        <div class="sel-item">
+          <div class="sel-cond">Caudal &gt; 500 L/s</div>
+          <div class="sel-rec">Circular radial o múltiples unidades rectangulares en paralelo</div>
+        </div>
+        <div class="sel-item">
+          <div class="sel-cond">Terreno reducido</div>
+          <div class="sel-rec">Circular o alta tasa con placas/tubos</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTE 3 ===== -->
+  <section class="parte" id="parte3">
+    <div class="parte-header p3-bg">
+      <div class="parte-meta">
+        <span class="parte-num">Parte III</span>
+        <span class="parte-autor">Gonzales Chirinos, R.R. · Nivel: Intermedio</span>
+      </div>
+      <h2 class="parte-titulo">Parámetros de Diseño</h2>
+    </div>
+    <div class="parte-body">
+      <div class="intro-block">
+        <p>
+          Los parámetros de diseño determinan las dimensiones físicas del sedimentador y garantizan que el proceso cumpla con los estándares de calidad del agua. Se calculan a partir del caudal de diseño y las características del agua cruda.
+        </p>
+      </div>
+
+      <h3>3.1 Carga Superficial (Tasa de Desbordamiento)</h3>
+      <p>Es el parámetro de diseño más importante. Representa el caudal por unidad de área superficial del sedimentador:</p>
+      <div class="formula-box">
+        <div class="formula">
+          <span>C<sub>s</sub></span>
+          <span class="eq">=</span>
+          <span class="frac">
+            <span class="num">Q</span>
+            <span class="den">A<sub>s</sub></span>
+          </span>
+        </div>
+        <div class="formula-legend">
+          <div><code>C<sub>s</sub></code> = carga superficial (m³/m²·d)</div>
+          <div><code>Q</code> = caudal de diseño (m³/d)</div>
+          <div><code>A<sub>s</sub></code> = área superficial del sedimentador (m²)</div>
+        </div>
+      </div>
+      <div class="param-box">
+        <div class="param-item">
+          <span class="param-name">Rango recomendado (agua potable)</span>
+          <span class="param-val">20 – 60 m³/m²·día</span>
+        </div>
+        <div class="param-item">
+          <span class="param-name">OPS/OMS para flóculos alum.</span>
+          <span class="param-val">30 – 50 m³/m²·día</span>
+        </div>
+      </div>
+
+      <h3>3.2 Tiempo de Retención Hidráulica (TRH)</h3>
+      <div class="formula-box">
+        <div class="formula">
+          <span>T<sub>r</sub></span>
+          <span class="eq">=</span>
+          <span class="frac">
+            <span class="num">V</span>
+            <span class="den">Q</span>
+          </span>
+        </div>
+        <div class="formula-legend">
+          <div><code>T<sub>r</sub></code> = tiempo de retención (h)</div>
+          <div><code>V</code> = volumen útil del sedimentador (m³)</div>
+          <div><code>Q</code> = caudal de diseño (m³/h)</div>
+        </div>
+      </div>
+      <div class="param-box">
+        <div class="param-item">
+          <span class="param-name">Valor típico de diseño</span>
+          <span class="param-val">2 – 4 horas</span>
+        </div>
+        <div class="param-item">
+          <span class="param-name">Mínimo aceptable</span>
+          <span class="param-val">1.5 horas</span>
+        </div>
+      </div>
+
+      <h3>3.3 Velocidad de Flujo Horizontal</h3>
+      <div class="formula-box">
+        <div class="formula">
+          <span>v<sub>h</sub></span>
+          <span class="eq">=</span>
+          <span class="frac">
+            <span class="num">Q</span>
+            <span class="den">B · H</span>
+          </span>
+        </div>
+        <div class="formula-legend">
+          <div><code>v<sub>h</sub></code> = velocidad horizontal (m/s)</div>
+          <div><code>B</code> = ancho del sedimentador (m)</div>
+          <div><code>H</code> = profundidad útil (m)</div>
+        </div>
+      </div>
+      <div class="param-box">
+        <div class="param-item">
+          <span class="param-name">Rango admisible</span>
+          <span class="param-val">0.015 – 0.030 m/s</span>
+        </div>
+        <div class="param-item">
+          <span class="param-name">Máximo recomendado</span>
+          <span class="param-val">0.05 m/s</span>
+        </div>
+      </div>
+
+      <h3>3.4 Número de Froude (Fr)</h3>
+      <p>Verifica que el flujo sea estable y laminar dentro del sedimentador:</p>
+      <div class="formula-box">
+        <div class="formula">
+          <span>Fr</span>
+          <span class="eq">=</span>
+          <span class="frac">
+            <span class="num">v<sub>h</sub></span>
+            <span class="den">√(g · R<sub>h</sub>)</span>
+          </span>
+        </div>
+        <div class="formula-legend">
+          <div><code>Fr</code> = número de Froude (adimensional)</div>
+          <div><code>v<sub>h</sub></code> = velocidad horizontal (m/s)</div>
+          <div><code>R<sub>h</sub></code> = radio hidráulico (m)</div>
+        </div>
+      </div>
+      <div class="param-box">
+        <div class="param-item">
+          <span class="param-name">Condición de diseño</span>
+          <span class="param-val">Fr &gt; 10<sup>-5</sup></span>
+        </div>
+      </div>
+
+      <h3>3.5 Número de Reynolds (Re)</h3>
+      <div class="formula-box">
+        <div class="formula">
+          <span>Re</span>
+          <span class="eq">=</span>
+          <span class="frac">
+            <span class="num">v<sub>h</sub> · R<sub>h</sub></span>
+            <span class="den">ν</span>
+          </span>
+        </div>
+        <div class="formula-legend">
+          <div><code>ν</code> = viscosidad cinemática del agua (m²/s)</div>
+        </div>
+      </div>
+      <div class="param-box">
+        <div class="param-item">
+          <span class="param-name">Flujo laminar</span>
+          <span class="param-val">Re &lt; 500</span>
+        </div>
+        <div class="param-item">
+          <span class="param-name">Condición deseable</span>
+          <span class="param-val">Re &lt; 20,000</span>
+        </div>
+      </div>
+
+      <h3>3.6 Resumen de Parámetros de Diseño</h3>
+      <div class="tabla-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Parámetro</th>
+              <th>Símbolo</th>
+              <th>Rango recomendado</th>
+              <th>Unidad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Carga superficial</td><td>C<sub>s</sub></td><td>20 – 60</td><td>m³/m²·d</td></tr>
+            <tr><td>Tiempo de retención</td><td>T<sub>r</sub></td><td>1.5 – 4</td><td>h</td></tr>
+            <tr><td>Profundidad útil</td><td>H</td><td>2.5 – 5.0</td><td>m</td></tr>
+            <tr><td>Velocidad horizontal</td><td>v<sub>h</sub></td><td>0.015 – 0.05</td><td>m/s</td></tr>
+            <tr><td>Relación L/B</td><td>—</td><td>3:1 – 6:1</td><td>—</td></tr>
+            <tr><td>Relación L/H</td><td>—</td><td>≥ 10:1</td><td>—</td></tr>
+            <tr><td>N° de Froude</td><td>Fr</td><td>&gt; 10<sup>-5</sup></td><td>adim.</td></tr>
+            <tr><td>N° de Reynolds</td><td>Re</td><td>&lt; 20,000</td><td>adim.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTE 4 ===== -->
+  <section class="parte" id="parte4">
+    <div class="parte-header p4-bg">
+      <div class="parte-meta">
+        <span class="parte-num">Parte IV</span>
+        <span class="parte-autor">Zaga Quispe, L. A. · Nivel: Avanzado</span>
+      </div>
+      <h2 class="parte-titulo">Diseño Hidráulico</h2>
+    </div>
+    <div class="parte-body">
+      <div class="intro-block">
+        <p>
+          El diseño hidráulico del sedimentador integra todos los parámetros estudiados en un procedimiento de cálculo sistemático. A continuación se desarrolla el procedimiento para un <strong>sedimentador rectangular convencional</strong> con un ejemplo numérico guiado.
+        </p>
+      </div>
+
+      <h3>4.1 Datos de Entrada</h3>
+      <p>Para iniciar el diseño se requiere:</p>
+      <ul>
+        <li><strong>Caudal de diseño (Q):</strong> Caudal máximo diario + factor de seguridad (10–20%).</li>
+        <li><strong>Temperatura del agua:</strong> Determina la viscosidad cinemática (ν).</li>
+        <li><strong>Turbiedad del agua cruda:</strong> Indica el tipo y densidad de partículas.</li>
+        <li><strong>Ensayo de jarras:</strong> Determina la dosis óptima de coagulante y el tamaño de flóculos.</li>
+      </ul>
+
+      <h3>4.2 Procedimiento de Cálculo Paso a Paso</h3>
+
+      <div class="paso-list">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div class="paso-content">
+            <strong>Definir caudal de diseño</strong>
+            <p>Q<sub>diseño</sub> = Caudal máximo horario × Factor de seguridad (1.15 – 1.25)</p>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div class="paso-content">
+            <strong>Seleccionar carga superficial (C<sub>s</sub>)</strong>
+            <p>Para agua flóculada con alumbre: C<sub>s</sub> = 30 – 50 m³/m²·día. Seleccionar según agua cruda.</p>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div class="paso-content">
+            <strong>Calcular área superficial</strong>
+            <div class="formula-inline">A<sub>s</sub> = Q / C<sub>s</sub></div>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">4</div>
+          <div class="paso-content">
+            <strong>Definir relación L/B y calcular dimensiones</strong>
+            <p>Adoptar L/B = 4:1 → B = √(A<sub>s</sub>/4), L = 4·B</p>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">5</div>
+          <div class="paso-content">
+            <strong>Determinar profundidad y volumen</strong>
+            <p>H = 3.0 m (zona de sedimentación) + 0.5 m (lodos) + 0.3 m (bordo libre)</p>
+            <div class="formula-inline">V = L × B × H</div>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">6</div>
+          <div class="paso-content">
+            <strong>Verificar tiempo de retención</strong>
+            <div class="formula-inline">T<sub>r</sub> = V / Q (debe ser ≥ 2 h)</div>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">7</div>
+          <div class="paso-content">
+            <strong>Verificar velocidad horizontal</strong>
+            <div class="formula-inline">v<sub>h</sub> = Q / (B × H) (debe ser &lt; 0.05 m/s)</div>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">8</div>
+          <div class="paso-content">
+            <strong>Calcular Re y Fr</strong>
+            <p>R<sub>h</sub> = (B·H)/(B+2H). Verificar Re &lt; 20,000 y Fr &gt; 10<sup>-5</sup>.</p>
+          </div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">9</div>
+          <div class="paso-content">
+            <strong>Diseño de estructuras auxiliares</strong>
+            <p>Pantalla deflectora de entrada, canaleta efluente, sistema de purga de lodos.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3>4.3 Ejemplo Numérico</h3>
+      <div class="ejemplo-box">
+        <div class="ej-title">Ejemplo: Sedimentador rectangular para Q = 50 L/s</div>
+        <div class="ej-content">
+          <div class="ej-dato"><strong>Datos:</strong> Q = 50 L/s = 4,320 m³/d; T°agua = 20°C; C<sub>s</sub> = 40 m³/m²·d</div>
+          <div class="ej-calc">
+            <div class="ec-step">
+              <span class="ec-label">Área superficial:</span>
+              <span class="ec-val">A<sub>s</sub> = 4,320 / 40 = <strong>108 m²</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">Relación L/B = 4:1 → B:</span>
+              <span class="ec-val">B = √(108/4) = <strong>5.20 m</strong> → adoptar <strong>5.5 m</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">Longitud:</span>
+              <span class="ec-val">L = 4 × 5.5 = <strong>22 m</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">Profundidad útil:</span>
+              <span class="ec-val">H = 3.0 m + 0.5 m (lodos) = <strong>3.5 m</strong> + 0.3 m bordo libre</span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">Volumen útil:</span>
+              <span class="ec-val">V = 22 × 5.5 × 3.0 = <strong>363 m³</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">T<sub>r</sub>:</span>
+              <span class="ec-val">363 / (50 × 3.6) = <strong>2.02 h ✓</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">v<sub>h</sub>:</span>
+              <span class="ec-val">(50/1000) / (5.5 × 3.0) = <strong>0.0030 m/s ✓</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">R<sub>h</sub>:</span>
+              <span class="ec-val">(5.5×3.0)/(5.5+6.0) = 16.5/11.5 = <strong>1.43 m</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">Re (ν=10<sup>-6</sup> m²/s):</span>
+              <span class="ec-val">0.0030 × 1.43 / 10<sup>-6</sup> = <strong>4,300 &lt; 20,000 ✓</strong></span>
+            </div>
+            <div class="ec-step">
+              <span class="ec-label">Fr:</span>
+              <span class="ec-val">0.0030 / √(9.81×1.43) = <strong>8×10<sup>-4</sup> &gt; 10<sup>-5</sup> ✓</strong></span>
+            </div>
+          </div>
+          <div class="ej-result">
+            ✅ Diseño satisfactorio: L=22 m, B=5.5 m, H total=3.8 m
+          </div>
+        </div>
+      </div>
+
+      <h3>4.4 Diseño de la Canaleta Efluente (Weir)</h3>
+      <p>La canaleta de salida distribuye la extracción del agua clarificada de forma uniforme, evitando velocidades ascensionales excesivas:</p>
+      <div class="formula-box">
+        <div class="formula">
+          <span>L<sub>w</sub></span>
+          <span class="eq">=</span>
+          <span class="frac">
+            <span class="num">Q</span>
+            <span class="den">C<sub>w</sub></span>
+          </span>
+        </div>
+        <div class="formula-legend">
+          <div><code>L<sub>w</sub></code> = longitud total del weir (m)</div>
+          <div><code>C<sub>w</sub></code> = carga de weir recomendada: 125 – 375 m³/m·d (agua potable)</div>
+        </div>
+      </div>
+
+      <h3>4.5 Sistema de Extracción de Lodos</h3>
+      <div class="tabla-wrapper">
+        <table>
+          <thead>
+            <tr><th>Sistema</th><th>Aplicación</th><th>Observaciones</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Raspadores mecánicos</td><td>Rectangulares grandes</td><td>Limpieza continua; mayor costo inicial</td></tr>
+            <tr><td>Puente giratorio</td><td>Circulares</td><td>Empuja lodos al pozo central</td></tr>
+            <tr><td>Tolvas de fondo</td><td>Pequeños (&lt; 20 m²)</td><td>Extracción por gravedad, operación manual</td></tr>
+            <tr><td>Hidráulico (tuberías)</td><td>Todos los tipos</td><td>Depresión de lodos con válvulas</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTE 5 ===== -->
+  <section class="parte" id="parte5">
+    <div class="parte-header p5-bg">
+      <div class="parte-meta">
+        <span class="parte-num">Parte V</span>
+        <span class="parte-autor">Quispe Zarate, S. L. · Nivel: Avanzado-Experto</span>
+      </div>
+      <h2 class="parte-titulo">Normativa Vigente: Peruana e Internacional</h2>
+    </div>
+    <div class="parte-body">
+      <div class="intro-block">
+        <p>
+          El diseño de sistemas de sedimentación para agua potable debe cumplir con el marco normativo aplicable. En el Perú existen instrumentos técnico-legales específicos, complementados con estándares internacionales reconocidos donde existan vacíos normativos.
+        </p>
+      </div>
+
+      <h3>5.1 Marco Normativo Nacional (Perú)</h3>
+
+      <div class="norma-card n-peru">
+        <div class="norma-header">
+          <div class="norma-bandera">🇵🇪</div>
+          <div>
+            <div class="norma-titulo">OS.020 – Plantas de Tratamiento de Agua para Consumo Humano</div>
+            <div class="norma-entidad">Reglamento Nacional de Edificaciones (RNE) – MVCS</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <p>Es la norma técnica peruana de referencia principal. Establece los criterios mínimos de diseño para plantas de tratamiento de agua potable, incluyendo los procesos de sedimentación:</p>
+          <ul>
+            <li>Define los rangos de carga superficial para sedimentadores convencionales.</li>
+            <li>Establece el tiempo mínimo de retención hidráulica (≥ 2 h para agua flóculada).</li>
+            <li>Exige presentar el análisis de número de Froude y Reynolds.</li>
+            <li>Indica que se deben diseñar mínimo 2 unidades de sedimentación para garantizar continuidad operativa.</li>
+            <li>Señala la obligatoriedad de contar con dispositivos de by-pass y vaciado.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="norma-card n-peru">
+        <div class="norma-header">
+          <div class="norma-bandera">🇵🇪</div>
+          <div>
+            <div class="norma-titulo">DS N° 031-2010-SA – Reglamento de la Calidad del Agua para Consumo Humano</div>
+            <div class="norma-entidad">MINSA / DIGESA</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <p>Establece los límites máximos permisibles (LMP) que el agua debe alcanzar <em>al final de todo el tratamiento</em>, incluyendo la sedimentación:</p>
+          <div class="tabla-wrapper">
+            <table>
+              <thead>
+                <tr><th>Parámetro</th><th>LMP</th><th>Unidad</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Turbiedad</td><td>5</td><td>UNT</td></tr>
+                <tr><td>Color</td><td>15</td><td>UC</td></tr>
+                <tr><td>Sólidos totales disueltos</td><td>1,000</td><td>mg/L</td></tr>
+                <tr><td>pH</td><td>6.5 – 8.5</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>La sedimentación debe reducir la turbiedad al menos un <strong>70 – 85%</strong> antes de la filtración para que el proceso total sea eficiente.</p>
+        </div>
+      </div>
+
+      <div class="norma-card n-peru">
+        <div class="norma-header">
+          <div class="norma-bandera">🇵🇪</div>
+          <div>
+            <div class="norma-titulo">Guía para el Diseño de Sedimentadores – MVCS / SUNASS</div>
+            <div class="norma-entidad">Ministerio de Vivienda, Construcción y Saneamiento</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <ul>
+            <li>Complementa la OS.020 con criterios de diseño hidráulico detallados.</li>
+            <li>Establece requisitos para plantas rurales (&lt; 10 L/s) y urbanas (&gt; 10 L/s).</li>
+            <li>Para zonas rurales: puede admitirse sedimentador simple (sin mecanismo de raspado) si Q &lt; 5 L/s.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="norma-card n-peru">
+        <div class="norma-header">
+          <div class="norma-bandera">🇵🇪</div>
+          <div>
+            <div class="norma-titulo">ECA Agua – DS N° 004-2017-MINAM</div>
+            <div class="norma-entidad">MINAM</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <p>Establece los Estándares de Calidad Ambiental para el agua. La categoría A1 (para tratamiento convencional) define las condiciones del agua cruda que puede tratarse con procesos estándar que incluyen sedimentación.</p>
+        </div>
+      </div>
+
+      <h3>5.2 Normativa Internacional de Referencia</h3>
+      <p>Donde la normativa peruana no cubre detalles específicos (por ejemplo, sedimentadores de alta tasa, materiales o manejo de lodos), se recurre a:</p>
+
+      <div class="norma-card n-int">
+        <div class="norma-header">
+          <div class="norma-bandera">🌐</div>
+          <div>
+            <div class="norma-titulo">AWWA Manual M37 – Operational Control of Coagulation and Filtration</div>
+            <div class="norma-entidad">American Water Works Association (EE.UU.)</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <ul>
+            <li>Referencia estándar en diseño y operación de sedimentadores en Latinoamérica.</li>
+            <li>Define criterios de carga superficial, tiempo de retención y velocidad de flujo.</li>
+            <li>Incluye metodologías para sedimentadores de alta tasa (placas y tubos).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="norma-card n-int">
+        <div class="norma-header">
+          <div class="norma-bandera">🌐</div>
+          <div>
+            <div class="norma-titulo">OPS/OMS – Guías para la Calidad del Agua de Bebida (4ª ed., 2017)</div>
+            <div class="norma-entidad">Organización Panamericana de la Salud</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <ul>
+            <li>Marco conceptual para diseño de plantas de tratamiento en países en desarrollo.</li>
+            <li>Recomienda C<sub>s</sub> = 30–50 m³/m²·d y T<sub>r</sub> ≥ 2 h para sedimentación convencional.</li>
+            <li>Proporciona criterios de turbiedad saliente del sedimentador (&lt; 10 UNT para ingreso a filtros).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="norma-card n-int">
+        <div class="norma-header">
+          <div class="norma-bandera">🌐</div>
+          <div>
+            <div class="norma-titulo">Ten States Standards (Recommended Standards for Water Works)</div>
+            <div class="norma-entidad">Great Lakes – Upper Mississippi River Board, EE.UU.</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <ul>
+            <li>Ampliamente referenciado en proyectos de agua potable en el Perú.</li>
+            <li>Carga de weir máxima: 375 m³/m·d para agua pre-flóculada.</li>
+            <li>Establece velocidades ascensionales para tubos y placas inclinadas.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="norma-card n-int">
+        <div class="norma-header">
+          <div class="norma-bandera">🌐</div>
+          <div>
+            <div class="norma-titulo">ISO 24512:2007 – Actividades relacionadas con los servicios de agua potable</div>
+            <div class="norma-entidad">Organización Internacional de Normalización</div>
+          </div>
+        </div>
+        <div class="norma-body">
+          <ul>
+            <li>Establece principios generales de gestión de servicios de agua potable.</li>
+            <li>Aplicable para sistemas de certificación de calidad en plantas de tratamiento.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>5.3 Cuadro Comparativo: Perú vs. Internacional</h3>
+      <div class="tabla-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Parámetro</th>
+              <th>RNE OS.020 (Perú)</th>
+              <th>AWWA / Ten States (EE.UU.)</th>
+              <th>OPS/OMS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Carga superficial</td>
+              <td>20 – 60 m³/m²·d</td>
+              <td>24 – 48 m³/m²·d</td>
+              <td>30 – 50 m³/m²·d</td>
+            </tr>
+            <tr>
+              <td>Tiempo retención</td>
+              <td>≥ 2 h</td>
+              <td>≥ 4 h (floc convenc.)</td>
+              <td>≥ 2 h</td>
+            </tr>
+            <tr>
+              <td>Carga de weir</td>
+              <td>No especifica</td>
+              <td>≤ 375 m³/m·d</td>
+              <td>125 – 500 m³/m·d</td>
+            </tr>
+            <tr>
+              <td>Unidades mínimas</td>
+              <td>2 unidades</td>
+              <td>2 unidades</td>
+              <td>2 unidades</td>
+            </tr>
+            <tr>
+              <td>Turbiedad salida</td>
+              <td>Indirectamente (DS 031)</td>
+              <td>&lt; 5 UNT</td>
+              <td>&lt; 10 UNT</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="nota-final">
+        <strong>Nota importante:</strong> En el Perú, cuando el RNE OS.020 no cubra un aspecto específico del diseño (p. ej., sedimentadores de alta tasa, gestión de lodos, materiales especiales), el proyectista deberá justificar el uso de normativa internacional (AWWA, OPS/OMS, Ten States) en la memoria descriptiva del proyecto, indicando expresamente la norma aplicada y su justificación técnica.
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">💧</div>
+      <div class="footer-text">
+        <strong>Sedimentación para Agua de Consumo Humano</strong><br/>
+        Trabajo Grupal · Ingeniería Sanitaria · 2025<br/>
+        <span>Jinchuña R. · Rojas D. · Gonzales R. · Zaga L. · Quispe S.</span>
+      </div>
+      <div class="footer-refs">
+        <div class="ref-title">Referencias</div>
+        <ul>
+          <li>RNE OS.020 – Plantas de Tratamiento (MVCS)</li>
+          <li>DS N° 031-2010-SA – MINSA</li>
+          <li>DS N° 004-2017-MINAM – ECA Agua</li>
+          <li>OPS/OMS – Guías Calidad Agua (2017)</li>
+          <li>AWWA Manual M37</li>
+          <li>Ten States Standards (GLUMRB)</li>
+          <li>Metcalf &amp; Eddy – Ingeniería de Aguas Residuales</li>
+          <li>Fair, Geyer &amp; Okun – Abastecimiento de Agua</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
